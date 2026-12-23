@@ -1,0 +1,343 @@
+{
+  "extName": {
+    "message": "Vault Semplice"
+  },
+  "extDescription": {
+    "message": "Cifra file, testi e immagini con una password dal tasto destro. Tutto resta sul tuo dispositivo."
+  },
+  "menuRoot": {
+    "message": "Vault Semplice"
+  },
+  "menuEncryptText": {
+    "message": "Cifra il testo"
+  },
+  "menuDecryptText": {
+    "message": "Decifra il testo"
+  },
+  "menuVaultQr": {
+    "message": "Crea un Vault QR (si apre con la password)"
+  },
+  "menuQrArt": {
+    "message": "Crea un QR code con QR Art Studio"
+  },
+  "menuEncryptImage": {
+    "message": "Cifra l'immagine"
+  },
+  "menuEncryptLink": {
+    "message": "Cifra il file collegato"
+  },
+  "back": {
+    "message": "Indietro"
+  },
+  "tagline": {
+    "message": "Cifratura nel tuo browser"
+  },
+  "homeFile": {
+    "message": "Cifra un file"
+  },
+  "homeFileHint": {
+    "message": "Crea un file .vault che si apre con la tua password"
+  },
+  "homeText": {
+    "message": "Cifra un testo"
+  },
+  "homeTextHint": {
+    "message": "Testo cifrato da incollare in un messaggio o un'email"
+  },
+  "homeOpen": {
+    "message": "Apri / decifra"
+  },
+  "homeOpenHint": {
+    "message": "File .vault, testi cifrati e Vault QR"
+  },
+  "homeQr": {
+    "message": "Vault QR"
+  },
+  "homeQrHint": {
+    "message": "Un QR code il cui contenuto si apre solo con la password"
+  },
+  "homeTip": {
+    "message": "Suggerimento: seleziona un testo o fai clic destro su un'immagine in qualsiasi pagina, poi scegli Vault Semplice."
+  },
+  "linkSite": {
+    "message": "Apri Vault Semplice"
+  },
+  "linkGuide": {
+    "message": "Guida all'estensione"
+  },
+  "linkPrivacy": {
+    "message": "Privacy"
+  },
+  "sourceLabel": {
+    "message": "Dalla pagina"
+  },
+  "allowAccess": {
+    "message": "Consenti l'accesso"
+  },
+  "allowAccessText": {
+    "message": "Per leggere questo file l'estensione ha bisogno del tuo permesso solo per $P1$. Puoi toglierlo quando vuoi da chrome://extensions.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "accessDenied": {
+    "message": "Permesso non concesso: il file non è stato letto."
+  },
+  "urlInvalid": {
+    "message": "Questo indirizzo non si può leggere."
+  },
+  "urlBlob": {
+    "message": "Questa immagine esiste solo dentro la pagina e non si può leggere. Salvala sul computer, poi usa Cifra un file."
+  },
+  "downloading": {
+    "message": "Lettura del file..."
+  },
+  "downloaded": {
+    "message": "Pronto: $P1$ ($P2$). Scegli una password.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "downloadFailed": {
+    "message": "Non è stato possibile leggere il file dal sito. Salvalo sul computer, poi usa Cifra un file."
+  },
+  "chooseFile": {
+    "message": "Scegli un file o trascinalo qui"
+  },
+  "chooseVault": {
+    "message": "Scegli un file .vault o trascinalo qui"
+  },
+  "reading": {
+    "message": "Lettura del file..."
+  },
+  "encryptButton": {
+    "message": "Cifra"
+  },
+  "working": {
+    "message": "Cifratura in corso... servono alcuni secondi"
+  },
+  "opening": {
+    "message": "Apertura in corso... servono alcuni secondi"
+  },
+  "fileDone": {
+    "message": "Fatto: il file cifrato è stato scaricato."
+  },
+  "downloadAgain": {
+    "message": "Scarica di nuovo"
+  },
+  "fileDoneHint": {
+    "message": "Si apre su vaultsemplice.com, nelle app di Vault Semplice e qui, solo con la password. Senza password nessuno può recuperarlo, nemmeno noi."
+  },
+  "again": {
+    "message": "Ricomincia"
+  },
+  "textLabel": {
+    "message": "Testo da cifrare"
+  },
+  "textPlaceholder": {
+    "message": "Scrivi o incolla il testo"
+  },
+  "textDone": {
+    "message": "Fatto: ecco il testo cifrato."
+  },
+  "textDoneHint": {
+    "message": "Mandalo come preferisci. Chi lo riceve lo apre su vaultsemplice.com, nelle app o con questa estensione, con la password che gli dai a parte."
+  },
+  "textFileName": {
+    "message": "testo-cifrato"
+  },
+  "copy": {
+    "message": "Copia"
+  },
+  "copied": {
+    "message": "Copiato"
+  },
+  "copyFailed": {
+    "message": "Copia non consentita"
+  },
+  "saveVault": {
+    "message": "Salva come .vault"
+  },
+  "openTabText": {
+    "message": "Testo o codice"
+  },
+  "openTabFile": {
+    "message": "File"
+  },
+  "openTextLabel": {
+    "message": "Testo cifrato, link o codice Vault QR"
+  },
+  "openTextPlaceholder": {
+    "message": "Incolla qui il testo cifrato"
+  },
+  "password": {
+    "message": "Password"
+  },
+  "passwordRepeat": {
+    "message": "Ripeti la password"
+  },
+  "showPassword": {
+    "message": "Mostra o nascondi la password"
+  },
+  "openButton": {
+    "message": "Apri"
+  },
+  "openDone": {
+    "message": "Aperto."
+  },
+  "openLinkIntro": {
+    "message": "Il codice contiene questo link:"
+  },
+  "openLink": {
+    "message": "Apri il link"
+  },
+  "linkHost": {
+    "message": "Porta a $P1$. Aprilo solo se ti fidi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "linkNotSecure": {
+    "message": "Porta a $P1$ senza HTTPS: la connessione non è cifrata.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "wifiName": {
+    "message": "Rete Wi-Fi:"
+  },
+  "wifiPassword": {
+    "message": "Password:"
+  },
+  "copyWifiPassword": {
+    "message": "Copia la password del Wi-Fi"
+  },
+  "openFileName": {
+    "message": "File:"
+  },
+  "downloadFile": {
+    "message": "Scarica il file"
+  },
+  "qrIntro": {
+    "message": "Il QR code contiene il tuo link o testo cifrato: la fotocamera del telefono apre vaultsemplice.com/qr, che chiede la password."
+  },
+  "qrLabel": {
+    "message": "Link o testo"
+  },
+  "qrPlaceholder": {
+    "message": "https://... o un testo breve"
+  },
+  "qrButton": {
+    "message": "Crea il Vault QR"
+  },
+  "qrDone": {
+    "message": "Fatto: ecco il tuo Vault QR."
+  },
+  "qrDoneHint": {
+    "message": "Stampalo o condividilo. Dai la password solo a chi deve leggere il contenuto."
+  },
+  "downloadPng": {
+    "message": "Scarica PNG"
+  },
+  "copyLink": {
+    "message": "Copia il link"
+  },
+  "level": {
+    "message": "Livello di sicurezza"
+  },
+  "levelStandard": {
+    "message": "Standard (Argon2id, 3 passaggi)"
+  },
+  "levelHigh": {
+    "message": "Alta (Argon2id, 6 passaggi)"
+  },
+  "levelMax": {
+    "message": "Massima (Argon2id, 10 passaggi)"
+  },
+  "passwordRule": {
+    "message": "Almeno 10 caratteri. Una frase breve si ricorda facilmente ed è difficile da indovinare."
+  },
+  "pwWeak": {
+    "message": "Troppo debole"
+  },
+  "pwFair": {
+    "message": "Accettabile: una password più lunga è più sicura"
+  },
+  "pwGood": {
+    "message": "Buona"
+  },
+  "pwStrong": {
+    "message": "Forte"
+  },
+  "title_encrypt_file": {
+    "message": "Cifra un file"
+  },
+  "title_encrypt_text": {
+    "message": "Cifra un testo"
+  },
+  "title_decrypt": {
+    "message": "Apri / decifra"
+  },
+  "title_vault_qr": {
+    "message": "Vault QR"
+  },
+  "errWrongPassword": {
+    "message": "Password sbagliata, oppure il file è stato modificato."
+  },
+  "errNeedsSite": {
+    "message": "Questo file usa un file chiave o Core Lock: aprilo su vaultsemplice.com."
+  },
+  "errIsKey": {
+    "message": "Questo è un file chiave, non un file cifrato."
+  },
+  "errNotVault": {
+    "message": "Questo non è un file o un testo cifrato con Vault Semplice, oppure è danneggiato."
+  },
+  "errUnsupported": {
+    "message": "Questa versione del formato non è supportata qui: aprilo su vaultsemplice.com."
+  },
+  "errTooLarge": {
+    "message": "Il file è troppo grande (massimo 1 GB)."
+  },
+  "errExpired": {
+    "message": "Questo file è scaduto e non si può più aprire."
+  },
+  "errMaxOpens": {
+    "message": "Questo file ha raggiunto il numero massimo di aperture."
+  },
+  "errQrTooLong": {
+    "message": "Troppo lungo per un Vault QR: massimo 500 byte."
+  },
+  "errQrBadContent": {
+    "message": "Questo contenuto non può andare in un Vault QR."
+  },
+  "errPasswordShort": {
+    "message": "La password deve avere almeno 10 caratteri."
+  },
+  "errPasswordMismatch": {
+    "message": "Le due password sono diverse."
+  },
+  "errEmpty": {
+    "message": "Prima scrivi o incolla qualcosa."
+  },
+  "errNoFile": {
+    "message": "Prima scegli un file."
+  },
+  "errNoPassword": {
+    "message": "Inserisci la password."
+  },
+  "errUnknown": {
+    "message": "Qualcosa non ha funzionato. Riprova."
+  }
+}

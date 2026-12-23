@@ -1,0 +1,30 @@
+{
+  "name": "vault-semplice-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vault Semplice browser extension: encrypt texts, images and files with a password from the right-click menu.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "homepage": "https://extension.vaultsemplice.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/diegobruvhrpiugvjrigjtibjte/vault-semplice-extension.git"
+  },
+  "scripts": {
+    "build": "node scripts/build-extension.mjs",
+    "test": "node scripts/build-extension.mjs && node --test tests/extension.test.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "2.0.1",
+    "@noble/post-quantum": "0.5.4",
+    "hash-wasm": "4.12.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "jszip": "3.10.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
