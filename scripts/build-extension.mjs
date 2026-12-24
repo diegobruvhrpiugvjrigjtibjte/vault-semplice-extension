@@ -18,7 +18,7 @@ const src = join(root, 'browser-extension', 'src');
 const dist = join(root, 'browser-extension', 'dist');
 const zipPath = join(root, 'download', 'vault-semplice-chrome-extension.zip');
 const ZIP_FOLDER = 'vault-semplice-extension';
-const FIXED_DATE = new Date('2026-12-22T12:00:00Z');
+const FIXED_DATE = new Date('2026-12-24T12:00:00Z');
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });

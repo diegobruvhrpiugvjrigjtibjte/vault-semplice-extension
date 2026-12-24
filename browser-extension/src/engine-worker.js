@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-only
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Runs the Vault Semplice engine (the same file used by the website, the CLI and the desktop app)
 // off the main thread, so Argon2id never freezes the window. Bundled by scripts/build-extension.mjs.
 import { encryptPasswordVault, decryptPasswordVault, detect, normalizeLevel, wipe } from '../../src/engine/vault-engine.mjs';

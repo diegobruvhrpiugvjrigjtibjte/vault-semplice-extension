@@ -1,9 +1,9 @@
 {
   "name": "vault-semplice-extension",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Vault Semplice browser extension: encrypt texts, images and files with a password from the right-click menu.",
-  "license": "AGPL-3.0-only",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "homepage": "https://extension.vaultsemplice.com/",
   "repository": {

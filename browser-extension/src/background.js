@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-only
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Vault Semplice extension: right-click menu. It never encrypts anything itself: it hands the
 // selection to the extension window (app.html) through chrome.storage.session (memory only) and
 // opens that window. No network, no page access.

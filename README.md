@@ -15,7 +15,7 @@
 <p align="center">
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-1a73e8">
   <img alt="Chrome 116+" src="https://img.shields.io/badge/Chrome%2C%20Edge%2C%20Brave-116%2B-2b6cb0">
-  <img alt="License AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-555">
+  <img alt="License PolyForm Noncommercial" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-555">
 </p>
 
 The browser extension of [Vault Semplice](https://vaultsemplice.com). It uses the same encryption engine as
@@ -133,4 +133,4 @@ tests/extension.test.mjs
 
 ## License
 
-[GNU Affero General Public License v3.0](LICENSE).
+Copyright 2026 Diego Lacarbonara. The code is public so that anyone can check what the extension does, but it is not open source: since version 1.0.1 it is released under the [PolyForm Noncommercial License 1.0.0](LICENSE), with [additional permissions](PERMISSIONS.md): the extension itself is free for everyone, also at work. Putting this code in a product or service that makes money needs a [commercial license](COMMERCIAL.md). Version 1.0.0 was released under the GNU AGPL v3 and keeps it.

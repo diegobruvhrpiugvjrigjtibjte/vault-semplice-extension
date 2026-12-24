@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-only
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Vault Semplice extension window: the toolbar popup (app.html?popup=1) and the window opened by the
 // right-click menu (app.html?job=<id>) or by the popup for file actions (app.html?view=<view>).
 // Everything happens on this device: the engine runs in engine-worker.js, nothing is sent anywhere.
@@ -305,7 +305,8 @@
   function nameFromUrl(parsed, type) {
     let base = 'image';
     if (parsed.protocol !== 'data:') {
-      const last = decodeURIComponent(parsed.pathname.split('/').filter(Boolean).pop() || '');
+      let last = parsed.pathname.split('/').filter(Boolean).pop() || '';
+      try { last = decodeURIComponent(last); } catch { /* a stray % in the address: keep it as it is */ }
       if (last) base = last;
     }
     base = safeName(base, 'file');

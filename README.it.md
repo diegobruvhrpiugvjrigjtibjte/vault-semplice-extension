@@ -15,7 +15,7 @@
 <p align="center">
   <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-1a73e8">
   <img alt="Chrome 116+" src="https://img.shields.io/badge/Chrome%2C%20Edge%2C%20Brave-116%2B-2b6cb0">
-  <img alt="Licenza AGPL-3.0" src="https://img.shields.io/badge/licenza-AGPL--3.0-555">
+  <img alt="Licenza PolyForm Noncommercial" src="https://img.shields.io/badge/licenza-PolyForm%20Noncommercial-555">
 </p>
 
 L'estensione per il browser di [Vault Semplice](https://vaultsemplice.com). Usa lo stesso motore di cifratura del sito
@@ -132,4 +132,4 @@ tests/extension.test.mjs
 
 ## Licenza
 
-[GNU Affero General Public License v3.0](LICENSE).
+Copyright 2026 Diego Lacarbonara. Il codice è pubblico perché chiunque possa controllare cosa fa l'estensione, ma non è open source: dalla versione 1.0.1 è distribuita con la [licenza PolyForm Noncommercial 1.0.0](LICENSE), con [permessi aggiuntivi](PERMISSIONS.md): l'estensione è gratis per tutti, anche per lavoro. Per mettere questo codice in un prodotto o servizio che fa guadagnare serve una [licenza commerciale](COMMERCIAL.md). La 1.0.0 è stata rilasciata con la GNU AGPL v3 e la mantiene.
