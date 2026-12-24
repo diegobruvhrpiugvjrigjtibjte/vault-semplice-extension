@@ -50,7 +50,9 @@ The interface is in English and Italian and follows the browser language.
 
 ## Install
 
-The extension is not on the Chrome Web Store yet. It takes one minute:
+**[Add it from the Chrome Web Store](https://chromewebstore.google.com/detail/kabhbjhnpclpbofnfinpjhpegaipgflb)**: one click, and it updates by itself.
+
+To read the code first and install it from the ZIP:
 
 1. Download `vault-semplice-chrome-extension.zip` from the [latest release](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-semplice-extension/releases/latest)
    or from [extension.vaultsemplice.com](https://extension.vaultsemplice.com/) and extract it. You get the folder `vault-semplice-extension`:
