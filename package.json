@@ -15,14 +15,14 @@
     "test": "node scripts/build-extension.mjs && node --test tests/extension.test.mjs"
   },
   "dependencies": {
-    "@noble/curves": "2.0.1",
-    "@noble/post-quantum": "0.5.4",
+    "@noble/curves": "2.5.2",
+    "@noble/post-quantum": "0.8.1",
     "hash-wasm": "4.13.0",
     "qrcode-generator": "2.0.4"
   },
   "devDependencies": {
     "esbuild": "0.28.2",
-    "jszip": "3.10.1"
+    "jszip": "3.10.2"
   },
   "engines": {
     "node": ">=20"
