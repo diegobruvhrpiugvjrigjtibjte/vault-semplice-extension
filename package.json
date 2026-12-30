@@ -1,6 +1,6 @@
 {
   "name": "vault-semplice-extension",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Vault Semplice browser extension: encrypt texts, images and files with a password from the right-click menu.",
   "license": "PolyForm-Noncommercial-1.0.0",
@@ -17,11 +17,11 @@
   "dependencies": {
     "@noble/curves": "2.0.1",
     "@noble/post-quantum": "0.5.4",
-    "hash-wasm": "4.12.0",
+    "hash-wasm": "4.13.0",
     "qrcode-generator": "2.0.4"
   },
   "devDependencies": {
-    "esbuild": "0.25.12",
+    "esbuild": "0.28.2",
     "jszip": "3.10.1"
   },
   "engines": {
